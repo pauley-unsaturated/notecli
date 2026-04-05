@@ -1,0 +1,18 @@
+{
+  "name": "notecli",
+  "version": "1.0.0",
+  "description": "Non-interactive Apple Notes CLI for macOS — scriptable, composable, fast",
+  "main": "index.js",
+  "bin": {
+    "notecli": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["apple", "notes", "cli", "macos", "applescript"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0"
+  }
+}
